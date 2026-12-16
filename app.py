@@ -130,6 +130,10 @@ if "analysis" not in st.session_state:
 def clear_analysis():
     st.session_state.analysis = None
 
+st.caption(
+    "Privacy notice: Text is processed on the hosting server. "
+    "Please use anonymized resumes and avoid sensitive information."
+)
 
 # ---------------------------------
 # 5. Input section
@@ -363,6 +367,6 @@ st.markdown("""
 <div class="footer">
     SkillMatch | Built with Python & Streamlit
     <br>
-    Local keyword-based resume analysis
+    Keyword-based resume analysis
 </div>
 """, unsafe_allow_html=True)

@@ -74,8 +74,10 @@ invalidation and report downloads.
 
 ## Privacy
 
-Resume analysis runs locally without external AI APIs
-or database storage.
+The application does not require external AI APIs
+or permanent database storage. When hosted online,
+resume text is processed on the hosting server.
+Users are encouraged to use anonymized resumes.
 
 ## Limitations
 
