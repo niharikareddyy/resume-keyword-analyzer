@@ -1,5 +1,12 @@
-https://resumeskillsmatcher.streamlit.app/
 # 🎯 SkillMatch — Resume Keyword Analyzer
+
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://resumeskillsmatcher.streamlit.app/)
+
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+
 
 A modern, interactive web application that helps job
 seekers compare their resumes against job descriptions
