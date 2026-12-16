@@ -69,15 +69,22 @@ Run the application:
 5. Calculate and visualize keyword alignment.
 6. Download the analysis report.
 
-## Testing
 
-- Functional testing: 9/9 passed
-- Regression testing: 6/6 passed
-- Combined manual test results: 15/15 passed
+## Testing and Quality Assurance
 
-Validated input handling, keyword accuracy, duplicate
-handling, score calculations, UI rendering, state
-invalidation and report downloads.
+| Test Category | Passed | Total |
+|---|---:|---:|
+| Functional Testing | 9 | 9 |
+| Regression Testing | 6 | 6 |
+| Cloud Deployment Testing | 9 | 9 |
+| Total | 24 | 24 |
+
+All 24 manual test checks passed successfully.
+
+Testing covered input validation, keyword extraction,
+duplicate handling, score calculations, UI rendering,
+session state, report downloads and cloud deployment.
+
 
 ## Privacy
 
@@ -114,6 +121,28 @@ Users are encouraged to use anonymized resumes.
 
 ### Complete Application View
 ![Full Application](screenshot/analysisfullscreen.png)
+
+
+
+## Try It Yourself
+
+Open the live application:
+https://resumeskillsmatcher.streamlit.app/
+
+Sample Resume:
+Software Engineer experienced in Java, Spring Boot,
+React and SQL.
+
+Sample Job Description:
+Seeking a developer with Java, Spring Boot, React,
+SQL, Docker and AWS experience.
+
+Expected Results:
+- Keyword Match: 66.7%
+- Required Skills: 6
+- Matching Skills: 4
+- Missing Skills: Docker and AWS
+
 
 
 ## Author
